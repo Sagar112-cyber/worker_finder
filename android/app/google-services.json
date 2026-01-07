@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "161590588300",
+    "project_id": "worker-finder-c1490",
+    "storage_bucket": "worker-finder-c1490.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:161590588300:android:db52ea5ccd1c83396a9ca9",
+        "android_client_info": {
+          "package_name": "com.example.worker_finder"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9KoAEaOEvgem4pr06DofDQC3hGny2pfE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
